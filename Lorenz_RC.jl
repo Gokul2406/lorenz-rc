@@ -373,7 +373,7 @@ md"""
 
 - **Regimes near and away from high dynamical sensitivity ("edge of chaos"):** Compare closed-loop forecasting performance across spectral-radius and input-scaling regimes—contrasting more damped/contractive reservoirs against high-sensitivity regimes near dynamic instability and to see where phase tracking and attractor preservation peak.
 
-- **Generalized synchronization perspective (following Ulrich Parlitz):** Investigate reservoir computing through the lens of generalized synchronization. This involves examining when the reservoir state becomes a smooth functional of the driving trajectory and how consistency/synchronization relates to forecasting accuracy and closed-loop behavior.
+- **Generalized synchronization perspective:** Investigate reservoir computing through the lens of generalized synchronization as done by the paper [Impact of weak generalized synchronization on time series forecasting using reservoir computers](https://pubs.aip.org/aip/cha/article/36/4/043125/3387375)
 """
 
 # ╔═╡ 00000000-0000-0000-0000-000000000001
